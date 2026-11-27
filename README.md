@@ -96,6 +96,10 @@ val xor: Cifrador = (c, k) => {
 | Cifrar    | `scala` | 5     | `vfdid` |
 | Aplicar de nuevo | `vfdid` | 5 | `scala` |
 
+| ------- Resultado de la Ejecucion -------|
+
+![Ejecución del programa](img/Prueba.png)
+
 ### Pruebas de error
 
 | Caso | Resultado |
