@@ -13,28 +13,6 @@ Motor de cifrado cuya estrategia de transformación se recibe como **parámetro*
  César      `E(x, k) = (pos(x) + k) mod 26` |
  XOR        `E(x, k) = ASCII(x) ⊕ k` (operador `^`) |
 
-## Estructura
-
-```
-cifrado-hof/
-├── build.sbt
-├── README.md
-└── src/main/scala/CifradoHOF.scala
-```
-
-## Ejecución
-
-Con sbt:
-
-```bash
-sbt run
-```
-
-O con scala-cli:
-
-```bash
-scala-cli run src/main/scala/CifradoHOF.scala
-```
 
 ## Desarrollo
 
